@@ -1,0 +1,681 @@
+{
+  "en": {
+    "overview": "Overview",
+    "how": "How it works",
+    "faq": "FAQ",
+    "install": "Get the app",
+    "tryDemo": "Try demo",
+    "badge": "AI meeting assistant",
+    "headline": "Focus on calls.",
+    "accent": "AI takes notes.",
+    "description": "MAMILE turns your team’s conversations into transcripts, meeting minutes and assigned tasks, all in one mobile app.",
+    "watch": "See it in action",
+    "learn": "Learn more",
+    "questions": "Questions",
+    "top": "Back to top",
+    "meeting": "Meeting",
+    "sync": "Product sync",
+    "recording": "Recording",
+    "transcript": "Transcript",
+    "notes": "Notes",
+    "summary": "AI summary",
+    "recap": "The team agreed to move the launch to Friday for final testing.",
+    "action": "Action item",
+    "update": "Update launch plan",
+    "tomorrow": "Tomorrow",
+    "demo": "Interactive demo",
+    "follow": "From call to follow-up.",
+    "sample": "Sample meeting",
+    "decision": "Decision",
+    "result": "Launch on Friday to allow more time for testing.",
+    "next": "Next steps",
+    "plan": "Alex will update the plan. Maya will send a new invite.",
+    "tasks": "Launch tasks",
+    "send": "Send calendar invite",
+    "why": "Why did we move the launch?",
+    "reason": "In Product sync, Lena proposed moving the launch to Friday to leave time for final testing.",
+    "steps": [
+      [
+        "Record",
+        "Stay in the conversation",
+        "Invite teammates with a meeting code and start recording once everyone agrees. Follow the discussion without typing every word."
+      ],
+      [
+        "Summarize",
+        "Review the minutes",
+        "MAMILE prepares a transcript and draft minutes after recording. Check the decisions, edit the wording and approve the record."
+      ],
+      [
+        "Assign",
+        "Give every task an owner",
+        "Turn a decision into a task with a deadline. Track progress alongside the meeting where the team made the decision."
+      ],
+      [
+        "Search",
+        "Find a past decision",
+        "Ask MAMILE AI a question about earlier meetings to pick up where your team left off."
+      ]
+    ],
+    "lines": [
+      [
+        "Lena",
+        "Let’s move the launch to Friday so we have time for final testing."
+      ],
+      [
+        "Alex",
+        "Sounds good. I’ll update the launch plan by tomorrow."
+      ],
+      [
+        "Maya",
+        "I’ll send the team a new calendar invite."
+      ]
+    ],
+    "faqs": [
+      [
+        "How do I join a meeting?",
+        "Enter the meeting code from your organizer in MAMILE to open the lobby and check in."
+      ],
+      [
+        "Can I edit the AI notes?",
+        "Yes. Review the transcript, correct the draft minutes and approve them before your team acknowledges the record."
+      ],
+      [
+        "What happens after a call?",
+        "MAMILE processes the recording into a transcript and minutes. You can revisit the meeting in your archive and follow up on assigned tasks."
+      ],
+      [
+        "Is the demo a live recording?",
+        "The demo uses a scripted team meeting. It never accesses your microphone."
+      ]
+    ],
+    "buttons": [
+      "Generate minutes",
+      "View tasks",
+      "Ask MAMILE AI",
+      "Replay demo"
+    ],
+    "language": "Language"
+  },
+  "ru": {
+    "overview": "Обзор",
+    "how": "Как это работает",
+    "faq": "Вопросы",
+    "install": "Скачать",
+    "tryDemo": "Демо",
+    "badge": "ИИ-помощник для встреч",
+    "headline": "Вы общаетесь.",
+    "accent": "ИИ ведёт записи.",
+    "description": "MAMILE превращает разговоры команды в расшифровки, протоколы и задачи с исполнителями. Всё в одном мобильном приложении.",
+    "watch": "Смотреть демо",
+    "learn": "Подробнее",
+    "questions": "Вопросы и ответы",
+    "top": "Наверх",
+    "meeting": "Встреча",
+    "sync": "О продукте",
+    "recording": "Идёт запись",
+    "transcript": "Расшифровка",
+    "notes": "Заметки",
+    "summary": "Итоги от ИИ",
+    "recap": "Команда перенесла запуск на пятницу, чтобы завершить тестирование.",
+    "action": "Задача",
+    "update": "Обновить план запуска",
+    "tomorrow": "Завтра",
+    "demo": "Интерактивное демо",
+    "follow": "От звонка к делу.",
+    "sample": "Пример встречи",
+    "decision": "Решение",
+    "result": "Запуск в пятницу, чтобы осталось время на тестирование.",
+    "next": "Дальше",
+    "plan": "Алекс обновит план. Майя отправит новое приглашение.",
+    "tasks": "Задачи к запуску",
+    "send": "Отправить приглашение из календаря",
+    "why": "Почему мы перенесли запуск?",
+    "reason": "На встрече о продукте Лена предложила перенести запуск на пятницу, чтобы успеть всё протестировать.",
+    "language": "Язык",
+    "lines": [
+      [
+        "Лена",
+        "Давайте перенесём запуск на пятницу, чтобы всё проверить."
+      ],
+      [
+        "Алекс",
+        "Хорошо, к завтрашнему дню обновлю план запуска."
+      ],
+      [
+        "Майя",
+        "Отправлю всем новое приглашение."
+      ]
+    ],
+    "steps": [
+      [
+        "Запись",
+        "Участвуйте в обсуждении",
+        "Пригласите коллег по коду встречи. Когда все согласятся, включите запись и сосредоточьтесь на разговоре."
+      ],
+      [
+        "Итоги",
+        "Проверьте протокол",
+        "После записи MAMILE подготовит расшифровку и проект протокола. Проверьте решения, уточните формулировки и утвердите протокол."
+      ],
+      [
+        "Задачи",
+        "Назначьте исполнителей",
+        "Создайте задачу на основе решения и укажите срок. Следите за ходом работы прямо на странице встречи."
+      ],
+      [
+        "Поиск",
+        "Найдите решение",
+        "Спросите MAMILE AI о прошлых встречах, чтобы продолжить с того места, где остановилась команда."
+      ]
+    ],
+    "buttons": [
+      "Создать протокол",
+      "К задачам",
+      "Спросить MAMILE AI",
+      "Повторить демо"
+    ],
+    "faqs": [
+      [
+        "Как присоединиться к встрече?",
+        "Введите в MAMILE код от организатора, чтобы войти в зал ожидания и отметить своё присутствие."
+      ],
+      [
+        "Можно ли редактировать записи ИИ?",
+        "Да. Проверьте расшифровку, исправьте проект протокола и утвердите его до того, как коллеги подтвердят ознакомление."
+      ],
+      [
+        "Что происходит после звонка?",
+        "MAMILE подготовит расшифровку и протокол по записи. В архиве можно вернуться к встрече и проверить выполнение задач."
+      ],
+      [
+        "Демо записывает звук?",
+        "Нет. В демо показана встреча по сценарию. Доступ к микрофону не требуется."
+      ]
+    ]
+  },
+  "kk": {
+    "overview": "Шолу",
+    "how": "Қалай жұмыс істейді",
+    "faq": "Сұрақтар",
+    "install": "Жүктеу",
+    "tryDemo": "Демо",
+    "badge": "Кездесуге арналған ЖИ көмекшісі",
+    "headline": "Сіз сөйлесіңіз.",
+    "accent": "ЖИ жазып алады.",
+    "description": "MAMILE команданың әңгімесін мәтінге түсіріп, хаттама жасайды және тапсырмаларды орындаушыларымен бірге көрсетеді. Бәрі бір мобильді қолданбада.",
+    "watch": "Демоны көру",
+    "learn": "Толығырақ",
+    "questions": "Сұрақтар мен жауаптар",
+    "top": "Жоғарыға",
+    "meeting": "Кездесу",
+    "sync": "Өнім туралы",
+    "recording": "Жазылуда",
+    "transcript": "Мәтін",
+    "notes": "Жазбалар",
+    "summary": "ЖИ түйіні",
+    "recap": "Команда соңғы сынақты аяқтау үшін іске қосуды жұмаға ауыстырды.",
+    "action": "Тапсырма",
+    "update": "Іске қосу жоспарын жаңарту",
+    "tomorrow": "Ертең",
+    "demo": "Интерактивті демо",
+    "follow": "Кездесуден іске дейін.",
+    "sample": "Кездесу үлгісі",
+    "decision": "Шешім",
+    "result": "Сынаққа уақыт қалдыру үшін өнімді жұмада іске қосу.",
+    "next": "Келесі қадамдар",
+    "plan": "Алекс жоспарды жаңартады. Майя жаңа шақыру жібереді.",
+    "tasks": "Іске қосу міндеттері",
+    "send": "Күнтізбеден шақыру жіберу",
+    "why": "Іске қосуды неге кейінге қалдырдық?",
+    "reason": "Өнім туралы кездесуде Лена соңғы сынаққа уақыт қалдыру үшін іске қосуды жұмаға ауыстыруды ұсынды.",
+    "language": "Тіл",
+    "lines": [
+      [
+        "Лена",
+        "Сынаққа үлгеру үшін іске қосуды жұмаға ауыстырайық."
+      ],
+      [
+        "Алекс",
+        "Жақсы, ертеңге дейін жоспарды жаңартамын."
+      ],
+      [
+        "Майя",
+        "Бәріне жаңа шақыру жіберемін."
+      ]
+    ],
+    "steps": [
+      [
+        "Жазу",
+        "Әңгімеге көңіл бөліңіз",
+        "Әріптестеріңізді кездесу коды арқылы шақырыңыз. Бәрі келіскенде жазуды бастаңыз. Әр сөзді түртіп алудың қажеті жоқ."
+      ],
+      [
+        "Қорытынды",
+        "Хаттаманы тексеріңіз",
+        "Жазба аяқталғанда MAMILE мәтін мен хаттама жобасын дайындайды. Шешімдерді тексеріп, мәтінді түзетіп, хаттаманы бекітіңіз."
+      ],
+      [
+        "Тапсырма",
+        "Жауапты адамды белгілеңіз",
+        "Шешім негізінде тапсырма құрып, мерзімін көрсетіңіз. Орындалу барысын сол кездесудің бетінен бақылаңыз."
+      ],
+      [
+        "Іздеу",
+        "Бұрынғы шешімді табыңыз",
+        "Жұмысты тоқтаған жерден жалғастыру үшін MAMILE AI жүйесінен өткен кездесулер туралы сұраңыз."
+      ]
+    ],
+    "buttons": [
+      "Хаттама жасау",
+      "Тапсырмаларды көру",
+      "MAMILE AI жүйесінен сұрау",
+      "Қайта көру"
+    ],
+    "faqs": [
+      [
+        "Кездесуге қалай қосыламын?",
+        "Күту залына кіріп, қатысуыңызды белгілеу үшін MAMILE қолданбасына ұйымдастырушы берген кодты енгізіңіз."
+      ],
+      [
+        "ЖИ жазбаларын өзгерте аламын ба?",
+        "Иә. Әріптестеріңіз танысқанын растамас бұрын мәтінді тексеріп, хаттама жобасын түзетіп, бекітіңіз."
+      ],
+      [
+        "Қоңыраудан кейін не болады?",
+        "MAMILE жазбаны мәтінге түсіріп, хаттама жасайды. Мұрағаттан кездесуді ашып, тапсырмалардың орындалуын бақылай аласыз."
+      ],
+      [
+        "Демо дауысымды жаза ма?",
+        "Жоқ. Демо сценарий бойынша жасалған кездесуді көрсетеді. Микрофонға қол жеткізбейді."
+      ]
+    ]
+  },
+  "uz": {
+    "overview": "Umumiy ma’lumot",
+    "how": "Qanday ishlaydi",
+    "faq": "Savollar",
+    "install": "Yuklab olish",
+    "tryDemo": "Demo",
+    "badge": "Uchrashuvlar uchun AI yordamchi",
+    "headline": "Siz suhbatlashing.",
+    "accent": "AI yozib oladi.",
+    "description": "MAMILE jamoa suhbatlarini matnga aylantiradi, bayonnoma tuzadi va har bir vazifaning mas’ulini ko‘rsatadi. Hammasi bitta mobil ilovada.",
+    "watch": "Demoni ko‘rish",
+    "learn": "Batafsil",
+    "questions": "Savol va javoblar",
+    "top": "Yuqoriga",
+    "meeting": "Uchrashuv",
+    "sync": "Mahsulot haqida",
+    "recording": "Yozilmoqda",
+    "transcript": "Suhbat matni",
+    "notes": "Qaydlar",
+    "summary": "AI xulosasi",
+    "recap": "Jamoa yakuniy sinov uchun ishga tushirishni jumaga ko‘chirdi.",
+    "action": "Vazifa",
+    "update": "Ishga tushirish rejasini yangilash",
+    "tomorrow": "Ertaga",
+    "demo": "Interaktiv demo",
+    "follow": "Suhbatdan amaliyotga.",
+    "sample": "Uchrashuv namunasi",
+    "decision": "Qaror",
+    "result": "Sinovga vaqt qolishi uchun mahsulotni juma kuni ishga tushirish.",
+    "next": "Keyingi qadamlar",
+    "plan": "Aleks rejani yangilaydi. Maya yangi taklifnoma yuboradi.",
+    "tasks": "Ishga tushirish vazifalari",
+    "send": "Taqvimdan taklifnoma yuborish",
+    "why": "Nega ishga tushirishni kechiktirdik?",
+    "reason": "Mahsulot haqidagi uchrashuvda Lena yakuniy sinovga vaqt qolishi uchun ishga tushirishni jumaga ko‘chirishni taklif qildi.",
+    "language": "Til",
+    "lines": [
+      [
+        "Lena",
+        "Sinovga ulgurish uchun ishga tushirishni jumaga ko‘chiraylik."
+      ],
+      [
+        "Aleks",
+        "Mayli, ertagacha rejani yangilayman."
+      ],
+      [
+        "Maya",
+        "Jamoaga yangi taklifnoma yuboraman."
+      ]
+    ],
+    "steps": [
+      [
+        "Yozish",
+        "Suhbatga e’tibor qarating",
+        "Hamkasblarni uchrashuv kodi bilan taklif qiling. Hamma rozi bo‘lgach, yozishni boshlang. Har bir so‘zni yozib o‘tirishingiz shart emas."
+      ],
+      [
+        "Xulosa",
+        "Bayonnomani tekshiring",
+        "Yozuv tugagach, MAMILE suhbat matni va bayonnoma loyihasini tayyorlaydi. Qarorlarni tekshiring, matnni tahrirlang va bayonnomani tasdiqlang."
+      ],
+      [
+        "Vazifalar",
+        "Har bir vazifaga mas’ul tayinlang",
+        "Qaror asosida vazifa yarating va muddat belgilang. Ish jarayonini o‘sha uchrashuv sahifasida kuzating."
+      ],
+      [
+        "Qidiruv",
+        "Oldingi qarorni toping",
+        "Ishni to‘xtagan joyingizdan davom ettirish uchun MAMILE AI’dan avvalgi uchrashuvlar haqida so‘rang."
+      ]
+    ],
+    "buttons": [
+      "Bayonnoma yaratish",
+      "Vazifalarni ko‘rish",
+      "MAMILE AI’dan so‘rash",
+      "Qayta ko‘rish"
+    ],
+    "faqs": [
+      [
+        "Uchrashuvga qanday qo‘shilaman?",
+        "Kutish xonasiga kirib, qatnashayotganingizni bildirish uchun MAMILE ilovasiga tashkilotchi bergan kodni kiriting."
+      ],
+      [
+        "AI qaydlarini tahrirlay olamanmi?",
+        "Ha. Jamoa bayonnoma bilan tanishganini tasdiqlashidan oldin suhbat matnini tekshiring, bayonnoma loyihasini tahrirlang va tasdiqlang."
+      ],
+      [
+        "Qo‘ng‘iroqdan keyin nima bo‘ladi?",
+        "MAMILE yozuvdan suhbat matni va bayonnoma tayyorlaydi. Arxivdan uchrashuvni ochib, vazifalar bajarilishini kuzatishingiz mumkin."
+      ],
+      [
+        "Demo ovozimni yozadimi?",
+        "Yo‘q. Demo ssenariy asosidagi uchrashuvni ko‘rsatadi. Mikrofondan foydalanmaydi."
+      ]
+    ]
+  },
+  "ar": {
+    "overview": "نظرة عامة",
+    "how": "كيف يعمل",
+    "faq": "الأسئلة",
+    "install": "حمّل التطبيق",
+    "tryDemo": "جرّب الآن",
+    "badge": "مساعد الاجتماعات بالذكاء الاصطناعي",
+    "headline": "ركّز على الحوار.",
+    "accent": "ودع التدوين لنا.",
+    "description": "يحوّل MAMILE محادثات فريقك إلى نصوص ومحاضر اجتماعات ومهام محددة المسؤوليات، كل ذلك في تطبيق واحد على هاتفك.",
+    "watch": "شاهد العرض",
+    "learn": "اعرف المزيد",
+    "questions": "الأسئلة الشائعة",
+    "top": "إلى الأعلى",
+    "meeting": "اجتماع",
+    "sync": "اجتماع المنتج",
+    "recording": "جارٍ التسجيل",
+    "transcript": "نص الحوار",
+    "notes": "ملاحظات",
+    "summary": "ملخص الذكاء الاصطناعي",
+    "recap": "اتفق الفريق على تأجيل الإطلاق إلى الجمعة لإتمام الاختبارات النهائية.",
+    "action": "مهمة",
+    "update": "تحديث خطة الإطلاق",
+    "tomorrow": "غدًا",
+    "demo": "عرض تفاعلي",
+    "follow": "من المكالمة إلى التنفيذ.",
+    "sample": "مثال لاجتماع",
+    "decision": "القرار",
+    "result": "الإطلاق يوم الجمعة لإتاحة وقت إضافي للاختبارات.",
+    "next": "الخطوات التالية",
+    "plan": "سيحدّث أليكس الخطة وسترسل مايا دعوة جديدة.",
+    "tasks": "مهام الإطلاق",
+    "send": "إرسال دعوة عبر التقويم",
+    "why": "لماذا أجّلنا الإطلاق؟",
+    "reason": "في اجتماع المنتج، اقترحت لينا تأجيل الإطلاق إلى الجمعة لإتاحة الوقت للاختبارات النهائية.",
+    "language": "اللغة",
+    "lines": [
+      [
+        "لينا",
+        "لنؤجّل الإطلاق إلى الجمعة حتى ننهي الاختبارات."
+      ],
+      [
+        "أليكس",
+        "حسنًا، سأحدّث خطة الإطلاق بحلول الغد."
+      ],
+      [
+        "مايا",
+        "سأرسل دعوة جديدة للفريق."
+      ]
+    ],
+    "steps": [
+      [
+        "التسجيل",
+        "شارك في الحوار",
+        "ادعُ زملاءك باستخدام رمز الاجتماع وابدأ التسجيل بعد موافقة الجميع. تابع النقاش دون الحاجة إلى تدوين كل كلمة."
+      ],
+      [
+        "التلخيص",
+        "راجع المحضر",
+        "بعد التسجيل، يُعدّ MAMILE نص الحوار ومسودة المحضر. راجع القرارات وعدّل الصياغة ثم اعتمد المحضر."
+      ],
+      [
+        "المهام",
+        "حدّد المسؤول عن كل مهمة",
+        "حوّل القرار إلى مهمة وحدّد موعد إنجازها. تابع التقدم من صفحة الاجتماع الذي اتخذ فيه الفريق القرار."
+      ],
+      [
+        "البحث",
+        "اعثر على قرار سابق",
+        "اسأل MAMILE AI عن الاجتماعات السابقة لمواصلة العمل من حيث توقّف فريقك."
+      ]
+    ],
+    "buttons": [
+      "إنشاء المحضر",
+      "عرض المهام",
+      "اسأل MAMILE AI",
+      "إعادة العرض"
+    ],
+    "faqs": [
+      [
+        "كيف أنضم إلى اجتماع؟",
+        "أدخل رمز الاجتماع الذي أرسله المنظّم في تطبيق MAMILE لدخول غرفة الانتظار وتسجيل حضورك."
+      ],
+      [
+        "هل يمكنني تعديل ملاحظات الذكاء الاصطناعي؟",
+        "نعم. راجع النص وصحّح مسودة المحضر واعتمدها قبل أن يؤكد الفريق الاطّلاع عليها."
+      ],
+      [
+        "ماذا يحدث بعد المكالمة؟",
+        "يحوّل MAMILE التسجيل إلى نص ومحضر اجتماع. يمكنك العودة إلى الاجتماع في الأرشيف ومتابعة المهام المسندة."
+      ],
+      [
+        "هل يسجّل العرض صوتي؟",
+        "لا. يعرض المثال اجتماعًا مكتوبًا مسبقًا ولا يستخدم الميكروفون."
+      ]
+    ]
+  },
+  "ky": {
+    "overview": "Обзор",
+    "how": "Кантип иштейт",
+    "faq": "Суроолор",
+    "install": "Жүктөө",
+    "tryDemo": "Демо",
+    "badge": "Жолугушуулар үчүн ЖИ жардамчысы",
+    "headline": "Сиз сүйлөшүңүз.",
+    "accent": "ЖИ жазып алат.",
+    "description": "MAMILE команданын сүйлөшүүсүн текстке айландырып, протокол түзөт жана тапшырмаларды аткаруучулары менен көрсөтөт. Баары бир мобилдик колдонмодо.",
+    "watch": "Демону көрүү",
+    "learn": "Кененирээк",
+    "questions": "Суроолор жана жооптор",
+    "top": "Жогору",
+    "meeting": "Жолугушуу",
+    "sync": "Өнүм тууралуу",
+    "recording": "Жазылууда",
+    "transcript": "Маек тексти",
+    "notes": "Эскертмелер",
+    "summary": "ЖИ корутундусу",
+    "recap": "Команда акыркы сыноону бүтүрүү үчүн ишке киргизүүнү жумага жылдырды.",
+    "action": "Тапшырма",
+    "update": "Ишке киргизүү планын жаңыртуу",
+    "tomorrow": "Эртең",
+    "demo": "Интерактивдүү демо",
+    "follow": "Маектен ишке чейин.",
+    "sample": "Жолугушуунун үлгүсү",
+    "decision": "Чечим",
+    "result": "Сыноого убакыт калтыруу үчүн өнүмдү жума күнү ишке киргизүү.",
+    "next": "Кийинки кадамдар",
+    "plan": "Алекс планды жаңыртат. Майя жаңы чакыруу жөнөтөт.",
+    "tasks": "Ишке киргизүү тапшырмалары",
+    "send": "Календардан чакыруу жөнөтүү",
+    "why": "Ишке киргизүүнү эмнеге жылдырдык?",
+    "reason": "Өнүм тууралуу жолугушууда Лена акыркы сыноого убакыт калтыруу үчүн ишке киргизүүнү жумага жылдырууну сунуштады.",
+    "language": "Тил",
+    "lines": [
+      [
+        "Лена",
+        "Сыноого жетишүү үчүн ишке киргизүүнү жумага жылдыралы."
+      ],
+      [
+        "Алекс",
+        "Макул, эртеңкиге чейин планды жаңыртам."
+      ],
+      [
+        "Майя",
+        "Баарына жаңы чакыруу жөнөтөм."
+      ]
+    ],
+    "steps": [
+      [
+        "Жаздыруу",
+        "Маекке көңүл буруңуз",
+        "Кесиптештериңизди жолугушуунун коду менен чакырыңыз. Баары макул болгондо жаздырууну баштаңыз. Ар бир сөздү жазып отуруунун кажети жок."
+      ],
+      [
+        "Жыйынтык",
+        "Протоколду текшериңиз",
+        "Жаздыруудан кийин MAMILE маектин текстин жана протоколдун долбоорун даярдайт. Чечимдерди текшерип, текстти оңдоп, протоколду бекитиңиз."
+      ],
+      [
+        "Тапшырма",
+        "Ар бир ишке жооптуу адамды дайындаңыз",
+        "Чечимдин негизинде тапшырма түзүп, мөөнөтүн белгилеңиз. Иштин жүрүшүн ошол жолугушуунун барагынан көзөмөлдөңүз."
+      ],
+      [
+        "Издөө",
+        "Мурунку чечимди табыңыз",
+        "Ишти токтогон жерден улантуу үчүн MAMILE AI жардамчысынан өткөн жолугушуулар тууралуу сураңыз."
+      ]
+    ],
+    "buttons": [
+      "Протокол түзүү",
+      "Тапшырмаларды көрүү",
+      "MAMILE AI жардамчысынан суроо",
+      "Кайра көрүү"
+    ],
+    "faqs": [
+      [
+        "Жолугушууга кантип кошулам?",
+        "Күтүү бөлмөсүнө кирип, катышууңузду белгилөө үчүн MAMILE колдонмосуна уюштуруучу берген кодду киргизиңиз."
+      ],
+      [
+        "ЖИ жазгандарды өзгөртсөм болобу?",
+        "Ооба. Кесиптештериңиз таанышканын ырастаганга чейин текстти текшерип, протоколдун долбоорун оңдоп, бекитиңиз."
+      ],
+      [
+        "Чалуудан кийин эмне болот?",
+        "MAMILE жаздыруудан маектин текстин жана протоколду даярдайт. Архивден жолугушууну ачып, тапшырмалардын аткарылышын көзөмөлдөй аласыз."
+      ],
+      [
+        "Демо үнүмдү жаздырабы?",
+        "Жок. Демо сценарий боюнча түзүлгөн жолугушууну көрсөтөт. Микрофонду колдонбойт."
+      ]
+    ]
+  },
+  "zh-CN": {
+    "overview": "概览",
+    "how": "使用方法",
+    "faq": "常见问题",
+    "install": "下载应用",
+    "tryDemo": "体验演示",
+    "badge": "AI 会议助手",
+    "headline": "专注交流，",
+    "accent": "让 AI 做记录。",
+    "description": "用 MAMILE，一部手机就能将团队对话转成文字、生成会议纪要，并为每项任务指定负责人。",
+    "watch": "观看演示",
+    "learn": "了解更多",
+    "questions": "常见问题",
+    "top": "返回顶部",
+    "meeting": "会议",
+    "sync": "产品同步会",
+    "recording": "录音中",
+    "transcript": "转写文本",
+    "notes": "笔记",
+    "summary": "AI 摘要",
+    "recap": "团队决定将上线时间推迟到周五，以便完成最后的测试。",
+    "action": "待办事项",
+    "update": "更新上线计划",
+    "tomorrow": "明天",
+    "demo": "互动演示",
+    "follow": "从开会到跟进",
+    "sample": "示例会议",
+    "decision": "会议决定",
+    "result": "周五上线，留出更多时间进行测试。",
+    "next": "后续安排",
+    "plan": "亚历克斯会更新计划，玛雅会发送新的邀请。",
+    "tasks": "上线任务",
+    "send": "发送日历邀请",
+    "why": "我们为什么推迟上线？",
+    "reason": "在产品同步会上，莉娜提议将上线时间推迟到周五，以便留出时间做最后的测试。",
+    "language": "语言",
+    "steps": [
+      [
+        "录音",
+        "专心参与讨论",
+        "通过会议码邀请同事，征得所有人同意后开始录音。无需逐字记录，专心参与讨论即可。"
+      ],
+      [
+        "总结",
+        "核对会议纪要",
+        "录音结束后，MAMILE 会生成转写文本和会议纪要草稿。核对会议决定，修改措辞，然后确认纪要。"
+      ],
+      [
+        "分配",
+        "为每项任务指定负责人",
+        "将会议决定转为任务并设置截止日期。你可以在对应的会议页面跟踪进度。"
+      ],
+      [
+        "搜索",
+        "查找之前的决定",
+        "向 MAMILE AI 询问以往会议的内容，了解团队上次讨论到了哪里，继续推进工作。"
+      ]
+    ],
+    "lines": [
+      [
+        "莉娜",
+        "我们把上线时间推迟到周五吧，这样就有时间做最后的测试了。"
+      ],
+      [
+        "亚历克斯",
+        "好，我会在明天之前更新上线计划。"
+      ],
+      [
+        "玛雅",
+        "我会给大家发一份新的日历邀请。"
+      ]
+    ],
+    "buttons": [
+      "生成会议纪要",
+      "查看任务",
+      "提问 MAMILE AI",
+      "重新演示"
+    ],
+    "faqs": [
+      [
+        "如何加入会议？",
+        "在 MAMILE 中输入组织者提供的会议码，进入等候室并签到。"
+      ],
+      [
+        "可以编辑 AI 生成的会议纪要吗？",
+        "可以。你可以核对转写文本，修改并确认纪要草稿，再由团队成员确认已阅。"
+      ],
+      [
+        "通话结束后会发生什么？",
+        "MAMILE 会将录音转成文字并生成会议纪要。你可以在归档中查看会议，跟进已分配的任务。"
+      ],
+      [
+        "演示会实时录音吗？",
+        "不会。演示使用预先编写的团队会议对话，不会访问你的麦克风。"
+      ]
+    ]
+  }
+}
