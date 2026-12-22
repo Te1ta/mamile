@@ -35,7 +35,17 @@ function Header({lang,change}){
  </header>
 }
 function Logo(){return <a className="logo" href="#home"><Image src={logo} alt="MAMILE" sizes="64px"/></a>}
-function Wave(){return <div className="wave">{Array.from({length:57},(_,i)=><i key={i} style={{height:Math.round(5+66*Math.pow(Math.sin(i*.18),2)*(.3+.7*Math.abs(Math.cos(i*12.3))))+'px',animationDelay:-i*.13+'s'}}/>)}</div>}
+function Wave(){
+ return <div className="wave">{Array.from({length: 10}, (_, group) =>
+   <span key={group} style={{animationDelay: -group*.37+'s'}}>
+     {Array.from({length: group===9 ? 3 : 6}, (_, offset) => {
+       const i=group*6+offset
+       const height=Math.round(5+66*Math.pow(Math.sin(i*.18),2)*(.3+.7*Math.abs(Math.cos(i*12.3))))
+       return <i key={i} style={{height,animationDelay:-i*.13+'s'}}/>
+     })}
+   </span>
+ )}</div>
+}
 function Transcript({t}){return t.lines.map(([name,line])=><div className="line" key={name}><b>{name[0]}</b><div><strong>{name}</strong>{line}</div></div>)}
 function Phone({t}){return <div className="stage" aria-hidden="true">
  <div className="phone">
@@ -83,19 +93,51 @@ export default function Home(){
    document.querySelector('meta[name="description"]')?.setAttribute('content',t.description)
  },[lang,t])
  useEffect(()=>{
- const media=matchMedia('(prefers-reduced-motion: reduce)')
- const move=()=>document.documentElement.style.setProperty('--scroll',media.matches?'0px':Math.min(scrollY,1000)+'px')
- move()
- addEventListener('scroll',move,{passive:true})
- const ob=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}))
- document.querySelectorAll('section').forEach(el=>ob.observe(el))
- return ()=>{removeEventListener('scroll',move);ob.disconnect()}
+   const hero=document.querySelector('.hero')
+   const parallax=matchMedia('(min-width: 801px) and (pointer: fine) and (prefers-reduced-motion: no-preference)')
+   let frame=0
+   function update(){
+     frame=0
+     hero.style.setProperty('--scroll', Math.min(scrollY,1000)+'px')
+   }
+   function move(){
+     if (!frame) frame=requestAnimationFrame(update)
+   }
+   function stop(){
+     removeEventListener('scroll',move)
+     cancelAnimationFrame(frame)
+     frame=0
+   }
+   function sync(){
+     stop()
+     if(parallax.matches){
+       update()
+       addEventListener('scroll',move,{passive:true})
+     } else hero.style.removeProperty('--scroll')
+   }
+   sync()
+   parallax.addEventListener('change',sync)
+   const observer=new IntersectionObserver(entries=>{
+     for(const entry of entries){
+       if(entry.target.tagName==='SECTION'){
+         if(entry.isIntersecting){
+           entry.target.classList.add('visible')
+           observer.unobserve(entry.target)
+         }
+       } else entry.target.classList.toggle('paused',!entry.isIntersecting)
+     }
+   })
+   document.querySelectorAll('section,.stage,article').forEach(el=>observer.observe(el))
+   return ()=>{
+     stop()
+     parallax.removeEventListener('change',sync)
+     observer.disconnect()
+   }
  },[])
  return <main id="home"><div className="hero">
  <Header lang={lang} change={change}/>
  <svg className="ribbon" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true">{Array.from({length:48},(_,i)=><path key={i} d={`M-10 ${330+i*3} C300 ${100+i*6} 470 ${650-i*4} 800 ${260+i*3} S1190 ${400-i*8} 1460 ${90+i*4}`}/>)}</svg>
  <div className="intro"><div className="copy">
- <label><Sparkles size={16} fill="currentColor"/> {t.badge}</label>
  <h1>{t.headline}<br/><i>{t.accent}</i></h1>
  <p>{t.description}</p>
  <div className="actions"><a className="cta" href="#demo"><Play size={16} fill="currentColor"/>{t.watch}</a><a href="#faq">{t.learn} <ChevronDown size={17}/></a></div>

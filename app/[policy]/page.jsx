@@ -35,8 +35,12 @@ export default async function Policy({params}) {
     {draft && <p className="draft"><strong>Draft for review.</strong> Pending approval. Bracketed fields require confirmation. This draft is not an offer or a request for consent.</p>}
     <p className="identity">MAMILE is the service name. “We” refers to {provider['Registered name and legal form'] || 'the provider identified below'}.</p>
     <div className="legal-jump"><a href="#contact">Contact us</a><a href="#provider">Provider and terms</a></div>
-    {policies[policy].map(([heading,body]) =>
-      <div key={heading}><h2>{heading}</h2><p>{body}</p></div>
+    {policy === 'privacy' && <div className="privacy-questions">
+      <strong>Common questions</strong>
+      {policies[policy].map(([heading,,id]) => id && <a key={id} href={'#'+id}>{heading}</a>)}
+    </div>}
+    {policies[policy].map(([heading,body,id]) =>
+      <div key={heading}><h2 id={id}>{heading}</h2><p>{body}</p></div>
     )}
     <h2 id="contact">Contact us</h2>
     <address>
