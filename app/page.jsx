@@ -1,4 +1,5 @@
 'use client'
+import PolicyLinks from './PolicyLinks'
 import {useEffect,useState} from 'react'
 import {AudioLines,ArrowUpRight,ArrowRight,Play,Signal,Wifi,BatteryFull,ChevronLeft,Ellipsis,Sparkles,SquareCheckBig,Pause,Square,Search,Plus,ChevronDown} from 'lucide-react'
 
@@ -101,5 +102,5 @@ export default function Home(){
  </div><Phone t={t}/></div></div>
  <Demo t={t}/>
  <section id="faq"><h2>{t.questions}</h2><div>{t.faqs.map(([q,a],i)=><details key={i}><summary>{q}<Plus/></summary><p>{a}</p></details>)}</div></section>
- <footer><Logo/><a href="#home">{t.top} ↑</a></footer></main>
+ <footer><Logo/><PolicyLinks/><a href="#home">{t.top} ↑</a></footer></main>
 }
