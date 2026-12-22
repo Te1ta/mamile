@@ -169,3 +169,10 @@ html:not(:lang(en)) h1{font-size:clamp(36px,4.85vw,70px);letter-spacing:-.05em}
   footer{flex-wrap:wrap;height:auto;padding:24px 0}
   footer .policies{order:3;width:100%;margin-top:12px}
 }
+.legal .draft{padding:16px 20px;background:#fff5dc;color:#714504;border-radius:12px}
+.legal .identity{margin-top:18px}
+.legal dl{margin:12px 0 32px;font-size:15px;line-height:1.55}
+.legal dl div{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #e6e3f0}
+.legal dd{margin:0;overflow-wrap:anywhere}
+.legal dd span{color:#875509}
+@media(max-width:600px){.legal dl div{grid-template-columns:1fr;gap:4px}}
