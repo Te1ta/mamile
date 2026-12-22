@@ -1,5 +1,7 @@
 // A blank value displays a draft field. Use “Not applicable” only after review.
 // Public information only. Never enter identity documents or private identifiers.
+// Set each flag only after the wording and operational commitments are approved.
+export const approved = {privacy: false, 'terms-of-use': false, 'terms-of-service': false}
 export const contact = {email: 'info@mamile.kz', phone: '+7 777 574 67 57'}
 
 export const provider = {
@@ -19,14 +21,16 @@ export const documents = {
     'Privacy contact and procedure for verifying requests': '',
     'Legal grounds by purpose, consent duration and effect of withdrawal': '',
     'Speech and AI providers, processing countries and transfer safeguards': '',
+    'Transfer destinations, onward recipients and grounds for each transfer': '',
+    'Voice sample and voiceprint retention after withdrawal or replacement': '',
     'Provider retention and any use of recordings or text for model training': '',
     'Storage locations and deletion periods for audio, voiceprints, archives and backups': '',
     'Website hosting logs, billing records and their retention periods': '',
   },
   'terms-of-use': {
     'Effective date, version and how users accept changes': '',
-    'Rights to use uploaded materials and generated documents': '',
-    'Grounds for restricting access, notice and appeal procedure': '',
+    'Additional plan restrictions on exports and generated documents, if any': '',
+    'Restriction notice channel and appeal response time': '',
   },
   'terms-of-service': {
     'Effective date, version and method of acceptance': '',
@@ -38,7 +42,7 @@ export const documents = {
     'Treatment of maintenance and third-party interruptions': '',
     'Refund verification, payment method and processing time': '',
     'Complaint handling and escalation procedure': '',
-    'Allocation of liability, subject to mandatory law': '',
+    'Any separately agreed business liability limits and exceptions': '',
   },
 }
 

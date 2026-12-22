@@ -176,3 +176,8 @@ html:not(:lang(en)) h1{font-size:clamp(36px,4.85vw,70px);letter-spacing:-.05em}
 .legal dd{margin:0;overflow-wrap:anywhere}
 .legal dd span{color:#875509}
 @media(max-width:600px){.legal dl div{grid-template-columns:1fr;gap:4px}}
+.legal-jump{display:flex;gap:12px 24px;flex-wrap:wrap;margin:20px 0;color:var(--purple);font-size:15px}
+.legal :is(#provider,#contact){scroll-margin-top:24px}
+.legal :is(h2,dt){break-after:avoid}
+.legal dl div{break-inside:avoid}
+@media print{.legal .legal-jump,.legal .policies,.legal>a{display:none}.legal{margin:0;width:100%}}

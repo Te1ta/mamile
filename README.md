@@ -11,3 +11,12 @@ The demo uses fictional meeting content and local React state. No Flutter files,
 # mamile
 # mamile
 # mamile
+
+## Legal review before publication
+
+Edit public details in `app/legalDetails.js` and the clauses in `app/policies.js`. Keep each approval flag false until that document is reviewed. An empty field also forces draft status. Do not publish private identifiers. Mark inapplicable fields explicitly after checking them.
+
+- Verify the provider against registration records and confirm customer types, applicable law, languages, complaint channels and any mandatory disclosures with local counsel. Review Kazakh and Russian versions before offering consumer subscriptions in Kazakhstan.
+- Reconcile privacy statements with production storage, chat permissions, vendor agreements, retention, backups and deletion tests. Check the separate consent flows for attendees, voice enrollment and international transfers. Review applicable AI labeling and metadata requirements on exported documents. A website notice cannot implement these controls.
+- Confirm the actual order, acceptance records, notice, renewal, cancellation, export and refund workflows. Test uptime calculations for partial months, concurrent outages and month boundaries. Preserve prior versions and effective dates.
+- Run `npm run build` and check all three routes before release. Website edits do not update the app's separate privacy text or consent prompts.
