@@ -8,8 +8,7 @@ a:hover,summary:hover{color:var(--purple)}
 header,footer,.intro,section{width:min(87%,1230px);margin:auto;position:relative}
 header,footer,.row,summary{justify-content:space-between}
 header,footer{height:104px}
-.logo{font-size:24px;letter-spacing:-1px;font-weight:850}
-.logo svg{color:var(--purple);width:37px;height:37px}
+.logo img{display:block;height:56px;width:auto}
 nav{gap:40px;font-size:14px}
 .cta{background:var(--purple);color:white;padding:17px 26px;border-radius:40px;box-shadow:0 9px 24px #6544ef33}
 header .cta{background:var(--ink);padding:13px 21px;font-size:14px;box-shadow:none}
@@ -88,7 +87,7 @@ h1{animation-delay:.12s!important}
 @media(max-width:1200px){.stage{scale:.82}}
 @media(max-width:980px){.stage{scale:.68}.intro{min-height:560px}.actions{gap:15px;font-size:13px}.actions .cta{padding:15px}}
 @media(max-width:800px){
-nav{display:none}header,footer{height:78px}.logo{font-size:19px}.logo svg{width:29px}header .cta{padding:10px 15px}
+nav{display:none}header,footer{height:78px}.logo img{height:46px}header .cta{padding:10px 15px}
 .intro,section{grid-template-columns:100%;padding:48px 0;gap:35px}
 .copy{text-align:center}.copy label,.copy p{margin:auto}
 h1{font-size:clamp(41px,12vw,76px);margin:18px 0}
@@ -151,7 +150,6 @@ html:not(:lang(en)) h1{font-size:clamp(36px,4.85vw,70px);letter-spacing:-.05em}
  header .cta svg{display:none}
 }
 @media(max-width:390px){
- header .logo{font-size:16px;gap:4px}
  header .cta{padding:10px}
  .locale{padding:0 6px}
  article .row,.sample label{flex-wrap:wrap}

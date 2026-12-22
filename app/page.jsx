@@ -2,6 +2,8 @@
 import {useEffect,useState} from 'react'
 import {AudioLines,ArrowUpRight,ArrowRight,Play,Signal,Wifi,BatteryFull,ChevronLeft,Ellipsis,Sparkles,SquareCheckBig,Pause,Square,Search,Plus,ChevronDown} from 'lucide-react'
 
+import Image from 'next/image'
+import logo from '../mamile_logo.png'
 import messages from './messages.json'
 
 const languages=[
@@ -31,7 +33,7 @@ function Header({lang,change}){
    </div>
  </header>
 }
-function Logo(){return <a className="logo" href="#home"><AudioLines strokeWidth={3}/>MAMILE</a>}
+function Logo(){return <a className="logo" href="#home"><Image src={logo} alt="MAMILE" sizes="64px"/></a>}
 function Wave(){return <div className="wave">{Array.from({length:57},(_,i)=><i key={i} style={{height:Math.round(5+66*Math.pow(Math.sin(i*.18),2)*(.3+.7*Math.abs(Math.cos(i*12.3))))+'px',animationDelay:-i*.13+'s'}}/>)}</div>}
 function Transcript({t}){return t.lines.map(([name,line])=><div className="line" key={name}><b>{name[0]}</b><div><strong>{name}</strong>{line}</div></div>)}
 function Phone({t}){return <div className="stage" aria-hidden="true">
